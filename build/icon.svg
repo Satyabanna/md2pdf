@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5aa7ff"/>
+      <stop offset="100%" stop-color="#2f6fe0"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eaf2ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1a3d7a" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1024" height="1024" rx="216" fill="url(#bg)"/>
+
+  <!-- Document card -->
+  <g filter="url(#shadow)">
+    <path d="M300 176 H616 L748 308 V824 A32 32 0 0 1 716 856 H300 A32 32 0 0 1 268 824 V208 A32 32 0 0 1 300 176 Z" fill="#ffffff"/>
+    <path d="M616 176 L748 308 H648 A32 32 0 0 1 616 276 Z" fill="#c9deff"/>
+  </g>
+
+  <!-- Text lines suggesting markdown content -->
+  <rect x="352" y="392" width="320" height="34" rx="17" fill="#8fb8f5"/>
+  <rect x="352" y="462" width="320" height="34" rx="17" fill="#c3d9fa"/>
+  <rect x="352" y="532" width="220" height="34" rx="17" fill="#c3d9fa"/>
+
+  <!-- Export arrow badge -->
+  <circle cx="700" cy="742" r="164" fill="#1f4fbf"/>
+  <circle cx="700" cy="742" r="164" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="10"/>
+  <path d="M700 668 V792 M700 792 L640 732 M700 792 L760 732" stroke="url(#arrow)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="614" y="826" width="172" height="34" rx="17" fill="#ffffff"/>
+</svg>

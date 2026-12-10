@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data:;" />
+<title>MD2PDF</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="toolbar">
+    <div class="group">
+      <button id="btn-new" title="New (Ctrl+N)">📄 New</button>
+      <button id="btn-open" title="Open (Ctrl+O)">📂 Open</button>
+      <button id="btn-save" title="Save (Ctrl+S)">💾 Save</button>
+      <button id="btn-saveas" title="Save As (Ctrl+Shift+S)">💾 Save As</button>
+    </div>
+    <div class="divider"></div>
+    <div class="group">
+      <button data-wrap="**" title="Bold (Ctrl+B)"><b>B</b></button>
+      <button data-wrap="_" title="Italic (Ctrl+I)"><i>I</i></button>
+      <button data-line="# " title="Heading 1">H1</button>
+      <button data-line="## " title="Heading 2">H2</button>
+      <button data-line="- " title="Bullet list">• List</button>
+      <button data-line="1. " title="Numbered list">1. List</button>
+      <button data-wrap="`" title="Inline code">&lt;/&gt;</button>
+      <button id="btn-link" title="Insert link">🔗</button>
+      <button id="btn-image" title="Insert image">🖼️</button>
+      <button data-line="> " title="Quote">❝</button>
+    </div>
+    <div class="divider"></div>
+    <div class="group">
+      <button id="view-editor" class="view-btn">Editor</button>
+      <button id="view-split" class="view-btn active">Split</button>
+      <button id="view-preview" class="view-btn">Preview</button>
+    </div>
+    <div class="spacer"></div>
+    <div class="group">
+      <button id="btn-export-pdf" class="primary" title="Export as PDF">⬇️ PDF</button>
+      <button id="btn-export-docx" class="primary" title="Export as DOCX">⬇️ DOCX</button>
+    </div>
+  </div>
+
+  <div id="workspace">
+    <textarea id="editor" spellcheck="false" placeholder="# Start typing Markdown here..."></textarea>
+    <div id="resizer"></div>
+    <div id="preview" class="markdown-body"></div>
+  </div>
+
+  <div id="statusbar">
+    <span id="status-file">Untitled.md</span>
+    <span id="status-dirty"></span>
+    <span class="spacer"></span>
+    <span id="status-words">0 words</span>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

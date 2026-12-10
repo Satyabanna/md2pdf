@@ -1,0 +1,66 @@
+{
+  "name": "md2pdf",
+  "version": "1.0.0",
+  "description": "Markdown editor with export to PDF and DOCX",
+  "main": "main.js",
+  "author": "md2pdf",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:linux": "electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "sharp": "^0.35.4"
+  },
+  "dependencies": {
+    "dompurify": "^3.1.7",
+    "html-to-docx": "^1.8.0",
+    "marked": "^14.1.2",
+    "marked-footnote": "^1.4.0",
+    "marked-gfm-heading-id": "^4.1.4"
+  },
+  "build": {
+    "appId": "com.md2pdf.app",
+    "productName": "MD2PDF",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "renderer.js",
+      "style.css",
+      "build/icon.png",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "portable": {
+      "artifactName": "MD2PDF-Portable.exe"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.png",
+      "category": "Office",
+      "artifactName": "MD2PDF-Linux.AppImage"
+    }
+  }
+}
